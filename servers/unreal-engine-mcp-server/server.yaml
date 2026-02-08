@@ -15,7 +15,7 @@ about:
   icon: https://raw.githubusercontent.com/ChiR24/Unreal_mcp/main/Public/icon.png
 source:
   project: https://github.com/ChiR24/Unreal_mcp
-  commit: 16f9feac2a1feb8bab9b8826fb965f2badffdb6d
+  commit: 29d1315c443ad58f9f78aded3c9dde6b15c8ba9c
 config:
   description: Configure the connection to Unreal Engine Remote Control API
   env:
