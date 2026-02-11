@@ -11,7 +11,7 @@ about:
   icon: https://avatars.githubusercontent.com/u/11214950?v=4
 source:
   project: https://github.com/mongodb-js/mongodb-mcp-server
-  commit: 717a6519580db44a7bdc33302945b6dccb52905b
+  commit: 3946e27bb59f6839ddc904d2fc5e4105b86f52fb
 config:
   description: Configure the connection to MongoDB
   secrets:
