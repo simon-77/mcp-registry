@@ -13,7 +13,7 @@ about:
   icon: https://avatars.githubusercontent.com/u/1424387?v=4
 source:
   project: https://github.com/keboola/mcp-server
-  commit: af8c671373530b3d069e3aa61be47d8d307424f7
+  commit: 3933a2a3f87aeb6ef725962f9c3bdb28b1f31388
 config:
   description: Configure the connection to your Keboola project
   secrets:
